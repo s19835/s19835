@@ -2,7 +2,7 @@
 
 <img src="https://img.shields.io/badge/⚡-MARIA%20NIRANJAN-000000?style=for-the-badge&labelColor=000000&color=000000" alt="Maria Niranjan" height="60"/>
 
-### `Environmental Data Scientist — Machine Learning & Information Design`
+### `Data Scientist — Machine Learning & Information Design`
 
 <br/>
 
